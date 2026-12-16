@@ -1,0 +1,35 @@
+{"question": "How much can I spend on food per day when I'm on a business trip?", "doc": "travel-and-expenses.md", "evidence": "$75 per day for meals"}
+{"question": "Can I fly business class to Singapore?", "doc": "travel-and-expenses.md", "evidence": "Business class needs written approval"}
+{"question": "What's the nightly hotel cap in London?", "doc": "travel-and-expenses.md", "evidence": "$220 per night"}
+{"question": "How long do I have to file an expense claim?", "doc": "travel-and-expenses.md", "evidence": "within 30 days of the expense"}
+{"question": "What is the reimbursement rate for driving my own car?", "doc": "travel-and-expenses.md", "evidence": "$0.62 per km"}
+{"question": "When do I need an itemised receipt?", "doc": "travel-and-expenses.md", "evidence": "above $25"}
+{"question": "How many vacation days do I get each year?", "doc": "paid-time-off.md", "evidence": "22 days of annual leave"}
+{"question": "Can unused holiday roll over to next year?", "doc": "paid-time-off.md", "evidence": "carry over up to 5 unused days"}
+{"question": "Do I need a doctor's note when I'm ill?", "doc": "paid-time-off.md", "evidence": "longer than three consecutive days"}
+{"question": "How long is paid leave for a new dad or adoptive parent?", "doc": "paid-time-off.md", "evidence": "10 weeks of fully paid"}
+{"question": "What happens if I have to work on a bank holiday because of an incident?", "doc": "paid-time-off.md", "evidence": "replacement day off"}
+{"question": "How long must my password be?", "doc": "security-basics.md", "evidence": "at least 14 characters"}
+{"question": "Can I use text message codes for two-factor login?", "doc": "security-basics.md", "evidence": "never SMS codes"}
+{"question": "My laptop might be hacked, what should I do?", "doc": "security-basics.md", "evidence": "within 1 hour"}
+{"question": "Am I allowed to paste shipment data into ChatGPT?", "doc": "security-basics.md", "evidence": "never be pasted into public AI tools"}
+{"question": "How fast must a sev1 page be acknowledged?", "doc": "on-call.md", "evidence": "within 5 minutes"}
+{"question": "What is the weekly on-call allowance?", "doc": "on-call.md", "evidence": "$350"}
+{"question": "When does the on-call handover happen?", "doc": "on-call.md", "evidence": "every Monday at 10:00"}
+{"question": "Who gets paged if the primary doesn't respond?", "doc": "on-call.md", "evidence": "escalates automatically to the"}
+{"question": "Can I ship to production on Friday afternoon?", "doc": "deployments.md", "evidence": "on Friday until 12:00"}
+{"question": "How does a canary release progress?", "doc": "deployments.md", "evidence": "5% of traffic for 15 minutes"}
+{"question": "Do I need permission to roll back a bad release?", "doc": "deployments.md", "evidence": "without approval"}
+{"question": "How quickly should the status page be updated in a major outage?", "doc": "incident-response.md", "evidence": "within 20 minutes"}
+{"question": "When is the postmortem due?", "doc": "incident-response.md", "evidence": "within 5 working days"}
+{"question": "Should the incident commander also debug the problem?", "doc": "incident-response.md", "evidence": "should not be the person debugging"}
+{"question": "How long do we keep proof of delivery documents?", "doc": "data-retention.md", "evidence": "kept for 7 years"}
+{"question": "How long are application logs retained?", "doc": "data-retention.md", "evidence": "30 days in hot storage"}
+{"question": "How fast must we handle a customer's deletion request?", "doc": "data-retention.md", "evidence": "within 30 days"}
+{"question": "How many days a week do hybrid staff come into the office?", "doc": "remote-work.md", "evidence": "at least two days a week"}
+{"question": "Can I work from Spain for a month?", "doc": "remote-work.md", "evidence": "up to 20 working days"}
+{"question": "What is the budget for a desk and chair when I start?", "doc": "remote-work.md", "evidence": "$600"}
+{"question": "When do new engineers get write access to production?", "doc": "onboarding.md", "evidence": "read-only for the first 90 days"}
+{"question": "How much is the yearly training budget?", "doc": "benefits.md", "evidence": "$1,500 per calendar year"}
+{"question": "Does the company match my pension contributions?", "doc": "benefits.md", "evidence": "up to 5% of base salary"}
+{"question": "Is there a gym allowance?", "doc": "benefits.md", "evidence": "$40 per month"}
